@@ -46,7 +46,7 @@ I build things that aligns with my passion.
 | Backend | Node.js · Express · Flask |
 | Database | MySQL · MongoDB |
 | DevOps | Git · GitHub · Linux |
-| Learning | [what you're currently picking up] |
+| Learning | GameMaker|
 
 ---
 
@@ -70,31 +70,6 @@ I build things that aligns with my passion.
 
 <!-- NOTE: Stats cards require public repos to display data.
      If they appear blank, it's because your repos are private. -->
-
----
-
-<!-- PROJECTS TABLE
-     List your best work. The more detail the better.
-     Link the project name to the repo URL.               -->
-## Projects
-
-| Name | Description | Stack | Status |
-|------|-------------|-------|--------|
-| [Project A](https://github.com/yourusername/project-a) | [What it does] | React, Node.js | ✅ Live |
-| [Project B](https://github.com/yourusername/project-b) | [What it does] | Python, Flask | 🚧 In progress |
-| [Project C](https://github.com/yourusername/project-c) | [What it does] | HTML, CSS, JS | ✅ Complete |
-
----
-
-<!-- ACHIEVEMENTS — Optional. List only real accomplishments.
-     Hackathons, awards, certifications, open source contributions. -->
-## Highlights
-
-- 🏆 [Hackathon or award name] — [brief result, e.g. 1st place, Regional]
-- 📜 [Certification name] — [Issuing organization]
-- 🌐 Contributed to [open source project] — [what you did]
-
-<!-- Remove this whole section if you don't have items to fill in yet. -->
 
 ---
 
